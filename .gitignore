@@ -1,0 +1,10 @@
+# 依赖与运行产物
+node_modules/
+*.log
+
+# 依赖版本已在 package.json 精确锁定，锁文件不入库
+package-lock.json
+
+# 个人数据绝不入库：缓存、档案、浏览器登录态、报告
+data/*
+!data/.gitkeep

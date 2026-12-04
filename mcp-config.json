@@ -1,0 +1,10 @@
+{
+  "_说明": "把这段配置加到支持 MCP 的 AI 客户端（Claude Desktop / Cursor / Antigravity / Cherry Studio 等）的 MCP 配置里即可。请把 <NODE_EXE> 与 <HUAWEI_MCP_DIR> 替换为本机实际路径。",
+  "mcpServers": {
+    "huawei-health": {
+      "command": "<NODE_EXE>",
+      "args": ["<HUAWEI_MCP_DIR>\\src\\mcp-server.js"],
+      "cwd": "<HUAWEI_MCP_DIR>"
+    }
+  }
+}
